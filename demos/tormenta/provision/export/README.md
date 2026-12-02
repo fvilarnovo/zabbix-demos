@@ -1,5 +1,7 @@
 # export/
 
+[English](README.en.md) | **Español**
+
 Aquí van los YAML exportados de Zabbix que `provisionar.py` importa al arrancar el contenedor
 (`templates_*.yaml`, `hosts_*.yaml`, `dashboards_*.yaml`; orden: templates, hosts, dashboards, resto).
 

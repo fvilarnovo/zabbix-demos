@@ -1,5 +1,7 @@
 # Despliegue de las demos en Dokploy
 
+[English](DESPLIEGUE-DOKPLOY.en.md) | **Español**
+
 Procedimiento para desplegar cualquier demo de este repositorio en Dokploy, junto a un stack de Zabbix 8.0. Es un documento general. El README de cada demo (`demos/<demo>/README.md`) es el específico: variables, puertos y comportamiento propios.
 
 Todo lo descrito aquí se verificó en un despliegue real.

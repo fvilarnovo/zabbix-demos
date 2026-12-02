@@ -1,5 +1,7 @@
 # Tormenta solar: Central Zabbix y ZABBIXSAT-1
 
+[English](README.en.md) | **Español**
+
 Una central nucleoeléctrica y un satélite de observación, en pixel art y en corte por pisos. Una tormenta geomagnética golpea a los dos a la vez y CEP de Zabbix 8.0 encuentra la causa común entre síntomas de dominios distintos: el satélite, la red eléctrica, la hora GPS, el reactor y un servicio instrumentado con APM.
 
 La historia está inspirada en la tormenta de mayo de 2024: alarmas de corriente inducida en transformadores, una central nuclear que bajó potencia por procedimiento, y satélites con arrastre y errores. Todo es simulado y ficticio: no hay datos de ninguna planta ni satélite reales. Los pedidos de imágenes sí generan trazas OpenTelemetry reales.

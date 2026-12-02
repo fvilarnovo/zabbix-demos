@@ -1,5 +1,7 @@
 # Demo Hotel Gran Zabbix 8.0
 
+[English](README.en.md) | **Español**
+
 Un hotel ficticio, el Hotel Gran Forum, instrumentado con OpenTelemetry para mostrar Zabbix 8.0 en vivo. La demo es **un solo contenedor** (`hotel-demo`) que corre todo: la webapp, los simuladores, la vista pixel art, el servicio de control y el provisioning de Zabbix.
 
 - Las trazas llegan por OTLP/gRPC al colector APM del proxy de Zabbix y se guardan en ClickHouse. Zabbix calcula KPI de negocio (visitas, reservas, consumos) a partir de ellas.

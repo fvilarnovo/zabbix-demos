@@ -1,5 +1,7 @@
 # Estadio Zabbix: noche de partido de Zabbix FC
 
+[English](README.en.md) | **Español**
+
 Un estadio de fútbol en pixel art y en corte lateral, en plena noche de partido: la tribuna, la cancha con su cartelería LED, los accesos, la boletería, la tienda oficial del club y, en el subsuelo, la sala eléctrica y el centro de control. Tres fallas distintas pueden ocurrir a la vez y CEP de Zabbix 8.0 separa cada una en su propio incidente, con su causa y sus síntomas, aunque crucen energía, pantallas, operación, negocio y servicios instrumentados con APM.
 
 Todo es simulado y ficticio: Zabbix FC, Deportivo Downtime y el estadio no existen, y no hay sensores ni equipos reales. Las compras de entradas, los pases por el molinete y las ventas de la tienda sí generan trazas OpenTelemetry reales.

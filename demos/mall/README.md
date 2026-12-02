@@ -1,5 +1,7 @@
 # Plaza Zabbix: un centro comercial en hora pico
 
+[English](README.en.md) | **Español**
+
 Un centro comercial en pixel art y en corte lateral: la azotea con los chillers del aire acondicionado, tres niveles de locales unidos por cuatro escaleras mecánicas, las puertas automáticas de la entrada y, en el sótano, el estacionamiento con su barrera, el generador, la UPS y la red de seguridad. Cuatro fallas distintas pueden ocurrir a la vez y CEP de Zabbix 8.0 separa cada una en su propio incidente, con su causa y sus síntomas, aunque crucen energía, clima, transporte vertical, seguridad, negocio y servicios instrumentados con APM.
 
 Todo es simulado y ficticio: Plaza Zabbix no existe y no hay sensores ni equipos reales. Las salidas del estacionamiento y las ventas de tarjetas de regalo sí generan trazas OpenTelemetry reales.

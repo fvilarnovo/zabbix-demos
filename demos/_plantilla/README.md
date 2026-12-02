@@ -1,5 +1,7 @@
 # Plantilla de demo Zabbix 8.0
 
+[English](README.en.md) | **Español**
+
 Demo mínima y funcional: un solo contenedor con una app FastAPI instrumentada con OpenTelemetry (trazas al
 proxy APM de Zabbix) y el provisioning de Zabbix al arrancar. Se despliega con Dokploy junto al stack de Zabbix.
 Las piezas genéricas (`supervisor.py`, `zbx_sender.py`, `zabbix_api.py`, `provision/provisionar.py`) son copias de

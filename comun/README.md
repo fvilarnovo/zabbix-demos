@@ -1,5 +1,7 @@
 # comun/
 
+[English](README.en.md) | **Español**
+
 Piezas genéricas (Python 3.12, solo biblioteca estándar) que comparten todas las demos. La fuente de verdad es
 esta carpeta: `nueva_demo.sh` las copia a cada demo nueva, y `demos/_plantilla/` guarda copias ya hechas.
 Si cambias algo aquí, vuelve a copiarlo a las demos que lo necesiten.

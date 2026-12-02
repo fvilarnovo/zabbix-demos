@@ -1,5 +1,7 @@
 # Provisioning de la demo del hotel
 
+[English](README.en.md) | **Español**
+
 Script idempotente que deja un Zabbix 8.0 listo para la demo (puede correr en cada arranque):
 espera la API, crea/actualiza la macro global `{$TRAPPER.ALLOWED_HOSTS}`, importa templates, hosts y dashboards,
 fija las macros de ClickHouse, corrige ítems trapper, crea las reglas CEP, opcionalmente el usuario MCP de solo

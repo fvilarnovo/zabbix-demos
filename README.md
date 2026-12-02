@@ -1,6 +1,10 @@
 # zabbix-demos
 
+[English](README.en.md) | **Español**
+
 Paquetes de demos de Zabbix 8.0 para desplegar con Dokploy como proyectos Compose.
+
+English-speaking teams: start with [docs/HOWTO.en.md](docs/HOWTO.en.md).
 
 Cada demo vive en `demos/<nombre>/` y trae:
 

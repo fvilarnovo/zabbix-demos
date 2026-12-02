@@ -1,5 +1,7 @@
 # Aeropuerto Forum
 
+[English](README.en.md) | **Español**
+
 Terminal aérea en 3D para demostrar OT, CEP y APM de Zabbix 8.0. El presentador provoca fallas tocando objetos de la escena y ve cómo reacciona Zabbix. Toda la operación es simulada y llega a Zabbix por trapper; las trazas del check-in son OpenTelemetry reales.
 
 Un solo contenedor corre la webapp 3D, cuatro servicios instrumentados, el generador de carga, el simulador, el control y el provisioning. Para desplegarla, sigue `docs/DESPLIEGUE-DOKPLOY.md`.
